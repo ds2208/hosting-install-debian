@@ -1,0 +1,18 @@
+[mysqld]
+#general tunning
+skip_name_resolve
+max_connections                 = 50
+
+#tmp table tunning
+tmp_table_size=2G
+tmp_memory_table_size=2G
+max_heap_table_size=2G
+
+#innodb tunning
+innodb_buffer_pool_size         = 3G
+innodb_log_file_size            = 124M
+innodb_file_per_table           = 1
+innodb_log_buffer_size          = 30M
+
+wait_timeout=30
+interactive_timeout = 300
